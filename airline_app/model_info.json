@@ -1,0 +1,7 @@
+{
+  "model_type": "RandomForestClassifier",
+  "test_accuracy": 0.961,
+  "test_macro_f1": 0.96,
+  "train_rows": 103904,
+  "test_rows": 25976
+}
